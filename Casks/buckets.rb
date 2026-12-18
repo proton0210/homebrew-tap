@@ -1,9 +1,9 @@
 cask "buckets" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.9.9"
-  sha256 arm:   "abaa2adf5d601ca474d0f1c45538739f4d8f9cca04913446161b057ff82132a4",
-         intel: "1049fc8c445418ee1f3f9e8275ad7ac68b1d61a1a86858a856f59a232779d217"
+  version "2.11.0"
+  sha256 arm:   "c4d9cea467bf5c76f922d88a974ec87114f2b4b3721288e281fd5254b2eaca8f",
+         intel: "1605caeae460cbf4ca39edeacca42627a740ba748bc8ffa21ee9c00c8a184483"
 
   url "https://github.com/proton0210/S3Console-Public-Releases/releases/download/v#{version}/Buckets-#{version}-mac-#{arch}.zip",
       verified: "github.com/proton0210/S3Console-Public-Releases/"
